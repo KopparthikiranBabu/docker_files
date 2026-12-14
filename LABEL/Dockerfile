@@ -3,3 +3,4 @@ FROM almalinux:9
 LABEL COURSE="docker" \
        TRAINER="siva" \
        DURATION="100hrs"
+       AUTHOR="joindevops"
